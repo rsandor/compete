@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# Generated problems and compiled binaries
+problems/
+.build/
